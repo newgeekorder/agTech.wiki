@@ -3,19 +3,16 @@
 ## Open Data 
 
 *  Food and Agriculture Organisation (FAO) of the United Nations - FAO's Statistics Database (FAOSTAT) http://faostat.fao.org/
-*  [[Aquastat | http://www.fao.org/nr/water/aquastat/main/index.stm]]
+* [[Aquastat | http://www.fao.org/nr/water/aquastat/main/index.stm]]
+* [[Colmbia's University use of Fao | http://iridl.ldeo.columbia.edu/maproom/Agriculture/Farming_Systems/Africa/ ]]
 
-Here's the link to the World Bank's datasets on Farming in Rural Areas of the World:
+* World Bank's datasets on [[Farming in Rural Areas of the World |  http://data.worldbank.org/topic/agriculture-and-rural-development]]
 
-http://data.worldbank.org/topic/agriculture-and-rural-development
+* The [[ CGIAR/CCAFS | https://thedata.harvard.edu/dvn/dv/CCAFSbaseline]] program at Harvard University collects and publishes data surveys related to Agriculture in Africa:
 
-The CGIAR/CCAFS program at Harvard University collects and publishes data surveys related to Agriculture in Africa:
 
-https://thedata.harvard.edu/dvn/dv/CCAFSbaseline
 
-Here's an example of where Columbia University has used the FAO data:
 
-http://iridl.ldeo.columbia.edu/maproom/Agriculture/Farming_Systems/Africa/
 
 Here's an example of where Australian Centre for International Agricultural Research has used FAO data on farming in Africa
 
