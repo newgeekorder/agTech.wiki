@@ -12,9 +12,12 @@
 
 * Australian Centre for International Agricultural Research has used FAO data on [[ farming in Africa | http://aciar.gov.au/files/node/14087/mapping_farming_systems_in_africa_21_june_2012_16871.ppt ]]
 
+* [[https://github.com/OADA/oada-formats |  Open Ag Data Formats]] for their api gateway including generic sensor data model, air-temperature, barometric-pressure, cloud-cover, dew-point, heading, location, rainfall, relative-humidity, soil-moisture, soil-temperature, solar-radiation, vibration, wind-direction, wind-speed, sensor-hub, sensor
+
 # Automation 
 
-## Api's 
+## Api's and Gateway 
+
 
 ## Temperature Monitoring
 
@@ -46,3 +49,4 @@ CRM
 
 ## Misc
 * [[http://csa-india.org/ | Center for Sustainable Agriculture]] and their questionnaire app at the [[https://github.com/PayPal-Opportunity-Hack-Chennai-2015/Centre-Sustainable-Agriculture | PayPal Hack]]
+* [[http://openag.io/ | Open Ag ]] 
