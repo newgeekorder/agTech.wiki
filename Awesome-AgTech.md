@@ -14,6 +14,8 @@
 
 * [[Open Ag Data Formats | https://github.com/OADA/oada-formats ]] for their api gateway including generic sensor data model, air-temperature, barometric-pressure, cloud-cover, dew-point, heading, location, rainfall, relative-humidity, soil-moisture, soil-temperature, solar-radiation, vibration, wind-direction, wind-speed, sensor-hub, sensor
 
+* USDA National Agricultural Statistics [[Service API wrapper | https://github.com/nickfrostatx/nass]] . https://nass.rtfd.org
+
 # Automation 
 
 ## Api's and Gateway 
