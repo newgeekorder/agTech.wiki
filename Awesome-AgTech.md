@@ -32,4 +32,5 @@
 
 # Management 
 
+CRM 
 * [[odoo module | https://github.com/OCA/vertical-agriculture  ]] for vertical agriculture
