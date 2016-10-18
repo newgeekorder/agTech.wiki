@@ -68,7 +68,7 @@ CRM
 * [[Center for Sustainable Agriculture | http://csa-india.org/ ]] and their questionnaire app at the [[ PayPal Hack | https://github.com/PayPal-Opportunity-Hack-Chennai-2015/Centre-Sustainable-Agriculture ]]
 * [[Open Government Partnership Data | http://www.opengovpartnership.org/groups/opendata/]]
 * [[ List of all US Government Agencies | https://www.usa.gov/federal-agencies/]] including various depts. of agriculture 
-* https://agfundernews.com/
+
 
 ### Meetup Groups 
 * [[ Adelaide AgTech |  http://www.meetup.com/Adelaide-AgTech-Meetup/]]
