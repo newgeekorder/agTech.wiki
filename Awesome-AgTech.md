@@ -67,3 +67,8 @@ CRM
 * [[Open Government Partnership Data | http://www.opengovpartnership.org/groups/opendata/]]
 * [[ List of all US Government Agencies | https://www.usa.gov/federal-agencies/]] including various depts. of agriculture 
 
+
+### Meetup Groups 
+* [[ Silcon Valley AgTech | http://www.meetup.com/Silicon-Valley-AgTech]]
+
+
