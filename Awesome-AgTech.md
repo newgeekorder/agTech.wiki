@@ -25,12 +25,12 @@
 ## Nitrogen 
 
 ## Water, Irrigation 
-* [[https://github.com/ReiniervdL/Vinduino| Vinduino]] is an open license project for agricultural irrigation management aimed at vinyards on open source Arduino. Including:
+* [[ Vinduino | https://github.com/ReiniervdL/Vinduino]] is an open license project for agricultural irrigation management aimed at vinyards on open source Arduino. Including:
 ** DIY calibrated gypsum soil moisture sensors (Watermark SS200 is also supported)
 ** Hand held sensor reader (soil moisture, soil/water salinity, water pressure)
 ** Solar powered remote sensor platform (Vinduino R3), available on Tindie.com Options include: 4 electrically separated inputs for soil moisture sensors Wifi (ESP8266) or Globalsat LM-210 LoRa module for long range (6 miles) Irrigation valve control, optional pressure sensor for valve operation feedback several options for temperature/humidity sensors Built in solar battery charger Built in real time clock for precise irrigation timing
 ** Gateway to connect multiple LoRa end nodes to the Internet via Wifi (Vinduino Gateway)
-* [[http://rayshobby.net/opensprinkler/ | Open Sprinkler]] 
+* [[Open Sprinkler | http://rayshobby.net/opensprinkler/ ]] 
 
 
 ## Hydroponics 
