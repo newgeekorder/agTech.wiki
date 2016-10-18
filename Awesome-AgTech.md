@@ -17,6 +17,7 @@
 # Automation 
 
 ## Api's and Gateway 
+* [[Open Ag Gateway Api Server | https://github.com/OADA/oada-api-server]] 
 
 
 ## Temperature Monitoring
@@ -46,6 +47,10 @@
 
 CRM 
 * [[odoo module | https://github.com/OCA/vertical-agriculture  ]] for vertical agriculture
+
+# Organizations
+## USA 
+* [[Open Ag Data Alliance | http://openag.io/ ]]
 
 ## Misc
 * [[http://csa-india.org/ | Center for Sustainable Agriculture]] and their questionnaire app at the [[https://github.com/PayPal-Opportunity-Hack-Chennai-2015/Centre-Sustainable-Agriculture | PayPal Hack]]
