@@ -52,6 +52,9 @@
 
 # Management 
 
+# Finance 
+* SF based [[AgFunder | https://agfunder.com/]] and their news, blog site |[[Ag Fund News | https://agfundernews.com/]]
+
 CRM 
 * [[odoo module | https://github.com/OCA/vertical-agriculture  ]] for vertical agriculture
 
@@ -66,9 +69,15 @@ CRM
 * [[Center for Sustainable Agriculture | http://csa-india.org/ ]] and their questionnaire app at the [[ PayPal Hack | https://github.com/PayPal-Opportunity-Hack-Chennai-2015/Centre-Sustainable-Agriculture ]]
 * [[Open Government Partnership Data | http://www.opengovpartnership.org/groups/opendata/]]
 * [[ List of all US Government Agencies | https://www.usa.gov/federal-agencies/]] including various depts. of agriculture 
-
+* https://agfundernews.com/
 
 ### Meetup Groups 
+* [[ Adelaide AgTech |  http://www.meetup.com/Adelaide-AgTech-Meetup/]]
+* [[ Austin Texas AgTech | http://www.meetup.com/AgTech-Austin/]]
+* [[ Berlin AgTech | https://www.meetup.com/AgTech-FoodTech/]]
+* [[ Israeli AgTech | https://www.meetup.com/Israeli-AgTech-Community/ ]]
+* [[ New York AgTech innovation | http://www.meetup.com/food-tech/events/227481929/ ]]
+* [[ New York AgTech | http://www.meetup.com/AgtechNYC/]]
 * [[ Netherlands AgTech | http://www.meetup.com/agtechnl/ ]]
 * [[ Silcon Valley AgTech | http://www.meetup.com/Silicon-Valley-AgTech]]
 
