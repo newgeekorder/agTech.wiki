@@ -54,6 +54,8 @@ CRM
 ## USA 
 * [[Open Ag Data Alliance | http://openag.io/ ]]
 
+## Netherlands 
+* [[ Farm Hack NL | http://www.farmhack.nl/ ]] 
+
 ## Misc
-* [[http://csa-india.org/ | Center for Sustainable Agriculture]] and their questionnaire app at the [[https://github.com/PayPal-Opportunity-Hack-Chennai-2015/Centre-Sustainable-Agriculture | PayPal Hack]]
-* [[http://openag.io/ | Open Ag ]] 
+* [[Center for Sustainable Agriculture | http://csa-india.org/ ]] and their questionnaire app at the [[ PayPal Hack | https://github.com/PayPal-Opportunity-Hack-Chennai-2015/Centre-Sustainable-Agriculture ]]
