@@ -50,13 +50,12 @@
 
 ## Big Data Analysis 
 
-# Management 
-
-# Finance 
-* SF based [[AgFunder | https://agfunder.com/]] and their news, blog site |[[Ag Fund News | https://agfundernews.com/]]
-
+## Management 
 CRM 
 * [[odoo module | https://github.com/OCA/vertical-agriculture  ]] for vertical agriculture
+
+## Finance 
+* SF based [[AgFunder | https://agfunder.com/]] and their news, blog site |[[Ag Fund News | https://agfundernews.com/]]
 
 # Organizations
 ## USA 
