@@ -26,6 +26,8 @@
 ## Api's and Gateway 
 * [[Open Ag Gateway Api Server | https://github.com/OADA/oada-api-server]] 
 
+## Light 
+* [[Sensor | https://github.com/ivyleavedtoadflax/Sensor]] raspberry pi powered sensor platform for monitoring internal and external temperature, light, and humidity.
 
 ## Temperature Monitoring
 
