@@ -24,6 +24,10 @@
 
 ## Nitrogen 
 
+## Water, Irrigation 
+* [[https://github.com/ReiniervdL/Vinduino| Vinduino]] is an open license project for agricultural irrigation management aimed at vinyards on open source Arduino
+
+
 ## Hydroponics 
 
 ## Data Capture including Drones 
