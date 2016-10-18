@@ -3,7 +3,7 @@
 ## Open Data 
 
 *  Food and Agriculture Organisation (FAO) of the United Nations - FAO's Statistics Database (FAOSTAT) http://faostat.fao.org/
-*  [[http://www.fao.org/nr/water/aquastat/main/index.stm | Aquastat]]
+*  [[Aquastat | http://www.fao.org/nr/water/aquastat/main/index.stm]]
 
 Here's the link to the World Bank's datasets on Farming in Rural Areas of the World:
 
