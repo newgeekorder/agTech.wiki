@@ -26,6 +26,7 @@
 
 ## Water, Irrigation 
 * [[https://github.com/ReiniervdL/Vinduino| Vinduino]] is an open license project for agricultural irrigation management aimed at vinyards on open source Arduino
+* [[http://rayshobby.net/opensprinkler/ | Open Sprinkler]] 
 
 
 ## Hydroponics 
