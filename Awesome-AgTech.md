@@ -69,6 +69,7 @@ CRM
 
 
 ### Meetup Groups 
+* [[ Netherlands AgTech | http://www.meetup.com/agtechnl/ ]]
 * [[ Silcon Valley AgTech | http://www.meetup.com/Silicon-Valley-AgTech]]
 
 
