@@ -23,6 +23,8 @@
 
 # Automation 
 
+* [[Open Garden | https://www.cooking-hacks.com/documentation/tutorials/open-garden-hydroponics-irrigation-system-sensors-plant-monitoring/ ]]  ![](https://www.cooking-hacks.com/media/cooking/images/documentation/open_garden/open_garden_gateway_top_diagram_small.jpg)
+
 ## Api's and Gateway 
 * [[Open Ag Gateway Api Server | https://github.com/OADA/oada-api-server]] 
 
