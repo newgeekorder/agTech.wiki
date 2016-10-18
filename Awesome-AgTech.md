@@ -29,3 +29,7 @@
 ## Data Capture including Drones 
 
 ## Big Data Analysis 
+
+# Management 
+
+* [[odoo module | https://github.com/OCA/vertical-agriculture  ]] for vertical agriculture
