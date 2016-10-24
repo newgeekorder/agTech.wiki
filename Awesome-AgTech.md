@@ -53,6 +53,9 @@
 
 ## Data Capture including Drones 
 
+[[ Pix4Dmapper | http://pix4d.com/ ]] Swiss based drone mapping, automatically processes terrestrial and aerial imagery acquired by light-weight UAV or aircraft using its innovative technology based purely on image content. This software converts your images into highly precise, customizable and timely results for a wide range of GIS and CAD applications.
+
+
 ## Big Data Analysis 
 
 ## Management 
